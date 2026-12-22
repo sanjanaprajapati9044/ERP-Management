@@ -1,0 +1,60 @@
+
+.class-table{
+   text-align: center;
+}
+.class-table td:nth-child(3){
+   display:flex;
+   justify-content:center;
+   align-items:center;
+}
+.class-modal-header{
+   display: flex;
+   justify-content:space-between;
+}
+.class-modal-header button{
+   border:none;
+   background:white;
+}
+.class-modal-body{
+   display: flex;
+   flex-direction:column; 
+}
+
+.class-modal-body input,select{
+   padding:5px;
+   border:2px solid lightgray;
+   width:100%;
+   border-radius: 5px;
+   margin:4px 0px;
+}
+
+.class-modal-select{
+   display:flex;
+   flex-direction:row;
+   margin:5px 0px;
+   gap:5px;
+}
+.class-modal-fee-radio{
+   display:flex;
+   justify-content: flex-start;
+   align-items:center;
+  
+   gap:10px;
+}
+.class-modal-fee-radio label{
+   width:100px;
+  
+}
+.class-modal-body button{
+   align-self:flex-end;
+   padding:3px 10px ;
+   border-radius: 5px;
+   color:white;
+   font-size:15px;
+   border:none;
+   display:flex;
+   gap:5px;
+   background-color: green;
+   margin-top:20px;
+   font-weight:bold;
+}

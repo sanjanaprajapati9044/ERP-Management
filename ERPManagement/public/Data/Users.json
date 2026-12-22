@@ -1,0 +1,111 @@
+[
+  {
+    "id":1,
+    "name": "Ankita",
+    "mobile": "9876500001",
+    "email": "ankita@gmail.com",
+    "otp": "12345",
+    "role": "admin",
+    "token": "qweriyuol123455%@"
+  },
+  {
+    "id":2,
+    "name": "Nitya",
+    "mobile": "9876500001",
+    "email": "nitya@gmail.com",
+    "otp": "5678",
+    "role": "superAdmin",
+    "token": "!3@wertytrriuj%"
+  },
+  { 
+    "id":3,
+    "name": "Roshan",
+    "mobile": "9876500001",
+    "email": "roshan@gmail.com",
+    "otp": "12345",
+    "role": "teacher",
+    "token": "!3@werteach34#iuj%"
+  },
+  {
+    "id": 4,
+    "name": "Arya",
+    "mobile": "9876500001",
+    "email": "arya@gmail.com",
+    "otp": "1234",
+    "role": "teacher",
+    "token": "aryaTeacherToken123"
+  },
+  {
+    "id": 5,
+    "name": "Riya",
+    "mobile": "9876500002",
+    "email": "riya@gmail.com",
+    "otp": "2468",
+    "role": "teacher",
+    "token": "riyaTeacherToken456"
+  },
+  {
+    "id": 6,
+    "name": "Neha",
+    "mobile": "9876500003",
+    "email": "neha@gmail.com",
+    "otp": "3579",
+    "role": "teacher",
+    "token": "nehaTeacherToken789"
+  },
+  {
+    "id": 7,
+    "name": "Pooja",
+    "mobile": "9876500004",
+    "email": "pooja@gmail.com",
+    "otp": "4680",
+    "role": "teacher",
+    "token": "poojaTeacherToken321"
+  },
+  {
+    "id": 8,
+    "name": "Kavita",
+    "mobile": "9876500005",
+    "email": "kavita@gmail.com",
+    "otp": "1357",
+    "role": "teacher",
+    "token": "kavitaTeacherToken654"
+  },
+  {
+    "id": 9,
+    "name": "Anjali",
+    "mobile": "9876500006",
+    "email": "anjali@gmail.com",
+    "otp": "5791",
+    "role": "teacher",
+    "token": "anjaliTeacherToken987"
+  },
+  {
+    "id": 10,
+    "name": "Vikas",
+    "mobile": "9876500007",
+    "email": "vikas@gmail.com",
+    "otp": "8642",
+    "role": "teacher",
+    "token": "vikasTeacherToken147"
+  },
+  {
+    "id": 11,
+    "name": "Amit",
+    "mobile": "9876500008",
+    "email": "amit@gmail.com",
+    "otp": "2580",
+    "role": "teacher",
+    "token": "amitTeacherToken258"
+  },
+  {
+    "id": 12,
+    "name": "Rohan",
+    "mobile": "9876500009",
+    "email": "rohan@gmail.com",
+    "otp": "3691",
+    "role": "teacher",
+    "token": "rohanTeacherToken369"
+  }
+]
+

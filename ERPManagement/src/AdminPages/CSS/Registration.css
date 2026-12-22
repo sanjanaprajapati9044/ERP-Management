@@ -1,0 +1,78 @@
+.registration-header{
+    margin:20px 0px;
+    padding:20px 5px;
+    border:1px solid lightgray;
+    background-color:white;
+    border-radius:10px;
+}
+.registration-info{
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    border:1px solid lightgray;
+    border:1px solid lightgray;
+    background-color:white;
+    border-radius:10px;
+    padding:20px 20px;
+    gap:10px;
+    margin-bottom:20px;
+}
+.registration-info p{
+    display:flex;
+    flex-direction:column;
+    border:1px solid lightgray;
+    padding:10px;
+    border-radius:10px;
+}
+.registration-info span{
+    font-weight:500;
+   
+}
+.registration-container{
+    display:flex;
+    flex-direction:column;
+    background-color: white;
+    padding:20px 20px;
+    border:1px solid lightgray;
+    border-radius:10px;
+}
+.registration-container-inner{
+    display: grid;
+    grid-template-rows:repeat(1f,8);
+    grid-template-columns: 1fr 1fr;
+    gap:15px
+
+}
+.registration-inner-box{
+    display: flex;
+    flex-direction:column;
+    margin:10px 0px;
+    border:1px solid lightgray;
+    border-radius:10px;
+    padding:20px;
+}
+.registration-inner-box label{
+    font-weight:500;
+}
+.registration-inner-box input{
+    padding:5px;
+    border:1px solid lightgray;
+    border-radius:5px;
+}
+.registration-inner-box select{
+    border:1px solid lightgray;
+    border-radius:5px;
+}
+.last-school-info{
+    display:flex;
+    gap:20px;
+}
+.last-school-child{
+    padding:20px;
+    border:1px solid lightgray;
+    border-radius:5px;
+}
+.last-school-info input{
+    padding:5px;
+    border:1px solid lightgray;
+    border-radius:5px;
+}

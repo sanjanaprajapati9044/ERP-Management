@@ -1,0 +1,128 @@
+[
+  {
+    "_id": 1,
+    "class": "LKG",
+    "subject": [
+      { "subject": "Mathematics", "teacher": "Arya", "teacherPhone": "9876500001" },
+      { "subject": "English", "teacher": "Riya", "teacherPhone": "9876500002" },
+      { "subject": "Hindi", "teacher": "Neha", "teacherPhone": "9876500003" },
+      { "subject": "EVS", "teacher": "Pooja", "teacherPhone": "9876500004" },
+      { "subject": "Drawing", "teacher": "Kavita", "teacherPhone": "9876500005" },
+      { "subject": "Rhymes", "teacher": "Anjali", "teacherPhone": "9876500006" },
+      { "subject": "Computer", "teacher": "Vikas", "teacherPhone": "9876500007" }
+    ],
+    "fee": [
+      { "feeType": "Admission Fee", "amount": 1000, "paymentType": "one time" },
+      { "feeType": "Tution Fee", "amount": 4000, "paymentType": "Monthly" },
+      { "feeType": "Exam Fee", "amount": 20, "paymentType": "Yearly" }
+    ]
+  },
+  {
+    "_id": 2,
+    "class": "UKG",
+    "subject": [
+      { "subject": "Mathematics", "teacher": "Amit", "teacherPhone": "9876500008" },
+      { "subject": "English", "teacher": "Riya", "teacherPhone": "9876500002" },
+      { "subject": "Hindi", "teacher": "Neha", "teacherPhone": "9876500003" },
+      { "subject": "EVS", "teacher": "Pooja", "teacherPhone": "9876500004" },
+      { "subject": "Drawing", "teacher": "Kavita", "teacherPhone": "9876500005" },
+      { "subject": "Rhymes", "teacher": "Anjali", "teacherPhone": "9876500006" },
+      { "subject": "Computer", "teacher": "Vikas", "teacherPhone": "9876500007" }
+    ],
+    "fee": [
+      { "feeType": "Admission Fee", "amount": 1000, "paymentType": "one time" },
+      { "feeType": "Tution Fee", "amount": 2000, "paymentType": "Monthly" },
+      { "feeType": "Exam Fee", "amount": 60, "paymentType": "Yearly" }
+    ]
+  },
+  {
+    "_id": 3,
+    "class": "1st",
+    "subject": [
+      { "subject": "Mathematics", "teacher": "Arya", "teacherPhone": "9876500001" },
+      { "subject": "English", "teacher": "Rohan", "teacherPhone": "9876500009" },
+      { "subject": "Hindi", "teacher": "Neha", "teacherPhone": "9876500003" },
+      { "subject": "EVS", "teacher": "Pooja", "teacherPhone": "9876500004" },
+      { "subject": "Computer", "teacher": "Vikas", "teacherPhone": "9876500007" },
+      { "subject": "Drawing", "teacher": "Kavita", "teacherPhone": "9876500005" },
+      { "subject": "General Knowledge", "teacher": "Anjali", "teacherPhone": "9876500006" }
+    ],
+    "fee": [
+      { "feeType": "Admission Fee", "amount": 1000, "paymentType": "one time" },
+      { "feeType": "Tution Fee", "amount": 2500, "paymentType": "Monthly" },
+      { "feeType": "Exam Fee", "amount": 20, "paymentType": "Yearly" }
+    ]
+  },
+  {
+    "_id": 4,
+    "class": "2nd",
+    "subject": [
+      { "subject": "Mathematics", "teacher": "Amit", "teacherPhone": "9876500008" },
+      { "subject": "English", "teacher": "Rohan", "teacherPhone": "9876500009" },
+      { "subject": "Hindi", "teacher": "Neha", "teacherPhone": "9876500003" },
+      { "subject": "EVS", "teacher": "Pooja", "teacherPhone": "9876500004" },
+      { "subject": "Computer", "teacher": "Vikas", "teacherPhone": "9876500007" },
+      { "subject": "Drawing", "teacher": "Kavita", "teacherPhone": "9876500005" },
+      { "subject": "General Knowledge", "teacher": "Anjali", "teacherPhone": "9876500006" }
+    ],
+    "fee": [
+      { "feeType": "Admission Fee", "amount": 1000, "paymentType": "one time" },
+      { "feeType": "Tution Fee", "amount": 2000, "paymentType": "Monthly" },
+      { "feeType": "Exam Fee", "amount": 100, "paymentType": "Yearly" }
+    ]
+  },
+  {
+    "_id": 5,
+    "class": "3rd",
+    "subject": [
+      { "subject": "Mathematics", "teacher": "Arya", "teacherPhone": "9876500001" },
+      { "subject": "English", "teacher": "Rohan", "teacherPhone": "9876500009" },
+      { "subject": "Hindi", "teacher": "Neha", "teacherPhone": "9876500003" },
+      { "subject": "Science", "teacher": "Pooja", "teacherPhone": "9876500004" },
+      { "subject": "Social Science", "teacher": "Amit", "teacherPhone": "9876500008" },
+      { "subject": "Computer", "teacher": "Vikas", "teacherPhone": "9876500007" },
+      { "subject": "General Knowledge", "teacher": "Anjali", "teacherPhone": "9876500006" }
+    ],
+    "fee": [
+      { "feeType": "Admission Fee", "amount": 4000, "paymentType": "one time" },
+      { "feeType": "Tution Fee", "amount": 2000, "paymentType": "Monthly" },
+      { "feeType": "Exam Fee", "amount": 20, "paymentType": "Yearly" }
+    ]
+  },
+  {
+    "_id": 6,
+    "class": "4th",
+    "subject": [
+      { "subject": "Mathematics", "teacher": "Arya", "teacherPhone": "9876500001" },
+      { "subject": "English", "teacher": "Rohan", "teacherPhone": "9876500009" },
+      { "subject": "Hindi", "teacher": "Neha", "teacherPhone": "9876500003" },
+      { "subject": "Science", "teacher": "Pooja", "teacherPhone": "9876500004" },
+      { "subject": "Social Science", "teacher": "Amit", "teacherPhone": "9876500008" },
+      { "subject": "Computer", "teacher": "Vikas", "teacherPhone": "9876500007" },
+      { "subject": "General Knowledge", "teacher": "Anjali", "teacherPhone": "9876500006" }
+    ],
+    "fee": [
+      { "feeType": "Admission Fee", "amount": 1000, "paymentType": "one time" },
+      { "feeType": "Tution Fee", "amount": 2000, "paymentType": "Monthly" },
+      { "feeType": "Exam Fee", "amount": 300, "paymentType": "Yearly" }
+    ]
+  },
+  {
+    "_id": 7,
+    "class": "5th",
+    "subject": [
+      { "subject": "Mathematics", "teacher": "Arya", "teacherPhone": "9876500001" },
+      { "subject": "English", "teacher": "Rohan", "teacherPhone": "9876500009" },
+      { "subject": "Hindi", "teacher": "Neha", "teacherPhone": "9876500003" },
+      { "subject": "Science", "teacher": "Pooja", "teacherPhone": "9876500004" },
+      { "subject": "Social Science", "teacher": "Amit", "teacherPhone": "9876500008" },
+      { "subject": "Computer", "teacher": "Vikas", "teacherPhone": "9876500007" },
+      { "subject": "General Knowledge", "teacher": "Anjali", "teacherPhone": "9876500006" }
+    ],
+    "fee": [
+      { "feeType": "Admission Fee", "amount": 1000, "paymentType": "one time" },
+      { "feeType": "Tution Fee", "amount": 2000, "paymentType": "Monthly" },
+      { "feeType": "Exam Fee", "amount": 20, "paymentType": "Yearly" }
+    ]
+  }
+]

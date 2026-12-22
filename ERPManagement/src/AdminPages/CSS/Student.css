@@ -1,0 +1,22 @@
+.student-header {
+    display:flex;
+    height:60px;
+    justify-content: flex-start;
+    gap:30px;
+    margin:20px 0px;
+    align-items:center;
+    padding:30px ;
+    border:1px solid  lightgray;
+    background-color:white;
+    border-radius:10px;
+}
+.student-header input{
+    padding: 5px;
+    border-radius:4px;
+    border:1px solid lightgray;
+    width:50%;
+}
+.student-container  tr th:nth-child(1),th:nth-child(5),td:nth-child(1),td:nth-child(5){
+    padding:10px 40px;
+    text-align:center;
+}

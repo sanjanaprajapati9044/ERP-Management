@@ -1,0 +1,132 @@
+
+.fee-header{
+    padding:10px;
+    border:1px solid lightgray;
+    margin:10px 0px;
+    border-radius:10px;
+    background: white;
+}
+.fee-searchbar{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:5px;
+    border:1px solid lightgray;
+    margin:10px 0px;
+    border-radius:10px;
+    padding:20px;
+    background: white;
+}
+
+.fee-searchbar input{
+    padding:5px;
+    border-radius:4px;
+    border:1px solid lightgray;
+    width:70%;
+    background-color: white;
+    outline: none;
+}
+.fee-searchbar button{
+   padding:6px;
+   border-radius:4px;
+   border:none;
+   background-color: rgb(13, 190, 63) ;
+   color:white;
+   font-weight:500;
+
+}
+.fee-searchbar button:hover{
+    background-color: green;
+}
+.fee-student-details{
+ padding:30px;
+ display:grid;
+ grid-template-rows:1fr 1fr;
+ grid-template-columns: 1fr 1fr 1fr;
+ border:1px solid lightgray;
+ margin: 30px 0px;
+ border-radius:10px;
+ padding:10px;
+ background-color: white;
+
+}
+
+.fee-student-details label{
+    border-radius:10px;
+    margin:10px;
+    border:1px solid lightgray;
+    padding:10px;
+}
+.fee-student-details label span{
+    font-size: medium;
+    font-weight: 500;
+}
+.fee-table-container{
+    border:1px solid lightgray;
+    padding:20px;
+    background-color:white;
+    border-radius:10px; 
+    margin-bottom:30px;
+   
+}
+
+.fee-table tbody button{
+    padding:3px 10px;
+    font-weight: 500;
+    background-color: rgb(13, 190, 63) ;
+    border:none;
+    color:white;
+    border-radius:5px; 
+}
+.fee-table tbody button:hover{
+    background-color: green;
+}
+.fee-details-container{
+    padding:10px 0px; 
+    display:flex;
+    flex-direction: column;
+    border:1px solid lightgray;
+    border-radius:10px; 
+    background-color:white;
+    padding:20px 20px;
+}
+.fee-details-container button:hover{
+    background-color: green;
+}
+.fee-details{
+    display:flex; 
+    margin-bottom:14px;
+    gap:10px;
+}
+.fee-details-child{
+   width:100%;
+   padding:20px;
+   border:1px solid lightgray;
+   border-radius: 5px;
+   
+}
+.fee-details-child p{
+    font-size:18px;
+    font-weight:400;
+}
+.fee-details-child input{
+    width:100%;
+    padding:4px;
+    border:1px solid lightgray;
+    border-radius: 5px;
+}
+
+.fee-details-container button{
+    align-self: end;
+    margin-right:10px;
+    border:none;
+    color:white;
+    background-color: rgb(13, 190, 63) ;
+    padding:4px 10px;
+    font-weight:500;
+    border-radius:4px;
+}
+.fee-table,.fee-details-container button:hover{
+    background-color: green;
+}

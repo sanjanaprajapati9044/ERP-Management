@@ -1,0 +1,56 @@
+[
+  {
+    "_id": 1,
+    "name": "Arya",
+    "mobile": "9876500001",
+    "email": "arya@school.com"
+  },
+  {
+    "_id": 2,
+    "name": "Riya",
+    "mobile": "9876500002",
+    "email": "riya@school.com"
+  },
+  {
+    "_id": 3,
+    "name": "Neha",
+    "mobile": "9876500003",
+    "email": "neha@school.com"
+  },
+  {
+    "_id": 4,
+    "name": "Pooja",
+    "mobile": "9876500004",
+    "email": "pooja@school.com"
+  },
+  {
+    "_id": 5,
+    "name": "Kavita",
+    "mobile": "9876500005",
+    "email": "kavita@school.com"
+  },
+  {
+    "_id": 6,
+    "name": "Anjali",
+    "mobile": "9876500006",
+    "email": "anjali@school.com"
+  },
+  {
+    "_id": 7,
+    "name": "Vikas",
+    "mobile": "9876500007",
+    "email": "vikas@school.com"
+  },
+  {
+    "_id": 8,
+    "name": "Amit",
+    "mobile": "9876500008",
+    "email": "amit@school.com"
+  },
+  {
+    "_id": 9,
+    "name": "Rohan",
+    "mobile": "9876500009",
+    "email": "rohan@school.com"
+  }
+]
